@@ -17,6 +17,21 @@ const server = http.createServer((req, res) => {
         `);
 
     }
+     else if (req.url === "/about") {
+
+        res.writeHead(200, { "Content-Type": "text/html" });
+
+        res.end(`
+            <h1>About Page</h1>
+            <p>This is the About Page.</p>
+
+            <a href="/">Home</a> |
+            <a href="/about">About</a> |
+            <a href="/contact">Contact</a>
+        `);
+
+    }
+
 });
 
 server.listen(PORT, () => {
