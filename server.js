@@ -31,6 +31,20 @@ const server = http.createServer((req, res) => {
         `);
 
     }
+     else if (req.url === "/contact") {
+
+        res.writeHead(200, { "Content-Type": "text/html" });
+
+        res.end(`
+            <h1>Contact Page</h1>
+            <p>Email: example@gmail.com</p>
+
+            <a href="/">Home</a> |
+            <a href="/about">About</a> |
+            <a href="/contact">Contact</a>
+        `);
+
+    }
 
 });
 
